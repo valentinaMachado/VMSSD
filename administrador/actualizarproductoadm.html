@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>ACTUALIZAR PRODUCTO</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <header class="header">
+
+      <section class="flex">
+         <img src="IMG/img2.jpg.png" alt="img2" class="img2">
+         <nav class="navbar">
+            <a href="paneladm.html">INICIO</a>
+            <a href="productosadm.html">PRODUCTOS</a>
+            <a href="pedidosadm.html">ORDENES</a>
+            <a href="cuentaadm.html">ADMINISTRADORES</a>
+            <a href="usuariosadm.html">USUARIOS</a>
+            <a href="#">MENSAJES</a>
+         </nav>
+         <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="user-btn" class="fas fa-user"></div>
+         </div>
+         <div class="profile">
+            <a href="#" class="btn">ACTUALIZAR PERFIL</a>
+            <div class="flex-btn">
+               <a href="#" class="option-btn">ACCESO</a>
+               <a href="#" class="option-btn">REGISTRO</a>
+            </div>
+            <a href="#" class="delete-btn">CERRAR SESIÓN</a>
+         </div>
+         
+      </section>
+   </header>
+
+    <section class="update-product">
+
+        <h1 class="heading">ACTUALIZAR PRODUCTO</h1>
+
+
+        <form action="" method="POST" enctype="multipart/form-data">
+            
+            <span>Actualizar nombre</span>
+            <input type="text" required placeholder="Nombre producto" name="name" maxlength="100" class="box" >
+            <span>Actualizar precio</span>
+            <input type="float" min="0" max="9999999999" required placeholder="Precio producto" name="price"  class="box">
+            <span>Actualizar categoria</span>
+            <select name="category" class="box" required>
+                <option value="fast food">COMIDA RÁPIDA</option>
+                <option value="drinks">BEBIDAS</option>
+            </select>
+            <span>Actualizar imagen</span>
+            <input type="file" name="image" class="box" accept="image/jpg, image/jpeg, image/png, image/webp">
+            <div class="flex-btn">
+                <input type="submit" value="ACTUALIZAR" class="btn" name="update">
+                <a href="#" class="option-btn">VOLVER</a>
+            </div>
+        </form>
+    </section>
+</body>

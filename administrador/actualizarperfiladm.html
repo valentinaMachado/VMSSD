@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>ACTUALIZAR PERFIL</title>
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+   <header class="header">
+
+      <section class="flex">
+         <img src="IMG/img2.jpg.png" alt="img2" class="img2">
+         <nav class="navbar">
+            <a href="paneladm.html">INICIO</a>
+            <a href="productosadm.html">PRODUCTOS</a>
+            <a href="pedidosadm.html">ORDENES</a>
+            <a href="cuentaadm.html">ADMINISTRADORES</a>
+            <a href="usuariosadm.html">USUARIOS</a>
+            <a href="#">MENSAJES</a>
+         </nav>
+         <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="user-btn" class="fas fa-user"></div>
+         </div>
+         <div class="profile">
+            <a href="#" class="btn">ACTUALIZAR PERFIL</a>
+            <div class="flex-btn">
+               <a href="#" class="option-btn">ACCESO</a>
+               <a href="#" class="option-btn">REGISTRO</a>
+            </div>
+            <a href="#" class="delete-btn">CERRAR SESIÓN</a>
+         </div>
+         
+      </section>
+   </header>
+ 
+
+   <section class="form-container">
+
+      <form action="" method="POST">
+       <h3>ACTUALIZAR PERFIL</h3>
+       <input type="text" name="name" maxlength="20" placeholder="Nombre" class="box">
+       <input type="password" name="new_pass" maxlength="20" placeholder="Nueva contraseña" class="box" >
+       <input type="password" name="confirm_pass" maxlength="20" placeholder="Confirmar nueva contraseña" class="box" >
+       <input type="submit" value="ACTUALIZAR" name="submit" class="btn">
+      </form>
+   </section>
+</body>
+</html>
